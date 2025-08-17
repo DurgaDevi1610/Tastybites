@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome to TASTY BITE</title>
+    <style>
+        body {
+            background: url("https://img.freepik.com/free-photo/top-view-burger-french-fries-plate_23-2148235027.jpg?semt=ais_hybrid&w=740");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .footer {
+            position: fixed; 
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(238, 97, 4, 0.7);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 16px;
+            font-family: 'Georgia', serif;
+        }
+
+        .footer a {
+            color: yellow;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .homeD {
+            display: flex;
+            justify-content: center;
+            padding-left: 50px;
+            /* padding-top: 100px; */
+            color: black;
+            font-size: 35px;
+            font-family: 'Georgia', serif;
+            text-shadow: 2px 2px 4px white;
+
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background-color: none;
+        }
+
+        .logo {
+            font-size: 42px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: black;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            flex-wrap: nowrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            padding: 6px 12px;
+            font-size: larger;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: white;
+            background-color: black;
+            border-radius: 7px;
+        }
+
+        .authentication-buttons {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-right: 50px;
+            color: white;
+
+        }
+
+        .authentication-buttons button {
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            background-color: black;
+            padding: 8px 18px;
+            color: white;
+        }
+
+        .authentication-buttons button a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            text-align: center;
+            background-color: rgba(252, 157, 49, 0.85);
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            width: 120px;
+            transition: transform 0.2s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .description {
+            margin-top: 8px;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            color:black;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">&#127839;<em>TastyBite</em></div>
+            <div class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="cart.html">Cart &#128722;</a>
+            </div>
+            <div class="authentication-buttons">
+
+                <button><a href="./login.html" style="text-decoration: none;">Sign in </a></button>
+            </div>
+        </div>
+    </header><br><br><br><br><br><br><br>
+    <div class="gallery">
+        <div class="gallery-item">
+            <a href="burger.html" style="text-decoration: none; color: black;">
+            <img src="https://content.jdmagicbox.com/v2/comp/hyderabad/a3/040pxx40.xx40.220920190827.i2a3/catalogue/donald-s-burger-hyderabad-burger-joints-lzerx9d5x4.jpg"
+                width="100px" height="100px" alt="burger"></a>
+            <div class="description"><a href="./burger.html" style="text-decoration: none";>Burger</a></div><br>
+        </div>
+        <div class="gallery-item">
+            <a href="biryani.html" style="text-decoration: none; color: black;">
+            <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg"
+                width="100px" height="100px" alt="Biryani"></a>
+            <div class="description"><a href="./biryani.html" style="text-decoration: none";>Biryani</a></div><br>
+        </div>
+        <div class="gallery-item">
+            <a href="pizza.html" style="text-decoration: none; color: black;">
+            <img src="https://againstthegraingourmet.com/cdn/shop/products/Pepperoni_Pizza_Beauty_1200x1200.jpg?v=1658703726"
+                width="100px" height="100px" alt="Pizza"></a>
+            <div class="description"><a href="./pizza.html" style="text-decoration: none";>Pizza</a></div><br>
+        </div>
+        <div class="gallery-item">
+            <a href="noodles.html" style="text-decoration: none; color: black;">
+            <img src="https://shwetainthekitchen.com/wp-content/uploads/2023/03/chinese-vegetable-noodles.jpg" width="100px" height="100px"
+                width="100px" height="100px" alt="Noodles"></a>
+            <div class="description"><a href="./noodles.html" style="text-decoration: none";>Noodles</a></div><br>
+        </div>
+        <div class="gallery-item">
+            <a href="soups.html" style="text-decoration: none; color: black;">
+            <img src="https://www.whiskaffair.com/wp-content/uploads/2016/08/Clear-Chicken-Soup-2-3.jpg" width="100px"
+                height="100px" alt="Soups"></a>
+            <div class="description"><a href="./soups.html" style="text-decoration: none";>Soups</a></div><br>
+        </div>
+        <div class="gallery-item">
+            <a href="desserts.html" style="text-decoration: none; color: black;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Desserts.jpg" width="100px"
+                height="100px" alt="Desserts"></a>
+            <div class="description"><a href="./desserts.html" style="text-decoration: none";>Ice Creams</a></div><br>
+        </div>
+    </div>
+
+
+    <div class="homeD">
+        <pre>    Taste the Difference,
+   Love the Experience... &#10084;
+ Where Every Bite is a Delight&#128522;</pre>
+    </div>
+    <footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2025 TastyBite. All rights reserved.</p>
+        <p>Follow us on
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a>
+        </p>
+    </div>
+</footer>
+</body>
+</html>

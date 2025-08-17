@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome to TASTY BITE</title>
+    <style>
+        body {
+            background: url("https://img.freepik.com/free-photo/top-view-burger-french-fries-plate_23-2148235027.jpg?semt=ais_hybrid&w=740");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(238, 97, 4, 0.7);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 16px;
+            font-family: 'Georgia', serif;
+        }
+
+        .footer a {
+            color: yellow;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background-color: none;
+        }
+
+        .logo {
+            font-size: 42px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: black;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            flex-wrap: nowrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            padding: 6px 12px;
+            font-size: larger;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: white;
+            background-color: black;
+            border-radius: 7px;
+        }
+
+        .authentication-buttons {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-right: 50px;
+            color: white;
+
+        }
+
+        .authentication-buttons button {
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            background-color: black;
+            padding: 8px 18px;
+            color: white;
+        }
+
+        .authentication-buttons button a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 140px auto 100px auto;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+        .button{
+            padding: 7px 15px;
+            border: 1px solid;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">&#127839;<em>TastyBite</em></div>
+            <div class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="cart.html">Cart &#128722;</a>
+            </div>
+            <div class="authentication-buttons">
+
+                <button><a href="./login.html" style="text-decoration: none;">Sign in </a></button>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+		<div class="header">
+			<h1>Contact Us</h1>
+			<p class="subheading">Get in touch with us</p>
+		</div>
+		<p>We would love to hear from you! Whether you have a question about a destination, need help with booking a trip, or just want to share your travel experiences with us, we're here to listen.</p>
+		<p>You can contact us in several ways:</p>
+		<ul>
+			<li>Email: tastybites@gmail.com</li>
+			<li>Phone: 555-555-5555</li>
+			<li>Address: 123 Main street, Madhapur, Hyderabad</li>
+		</ul>
+		<form class="form">
+			<label class="label" for="name">Name:</label>
+			<input class="input" type="text" id="name" name="name"><br><br>
+			<label class="label" for="email">Email:</label>
+			<input class="input" type="email" id="email" name="email"><br><br>
+			<label class="label" for="message">Query:</label>
+			<textarea class="textarea" id="message" name="message"></textarea><br><br>
+			<input class="button" type="submit" value="Send">
+		</form>
+	</div>
+    <footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2025 TastyBite. All rights reserved.</p>
+        <p>Follow us on
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a>
+        </p>
+    </div>
+</footer>
+</body>
+</html>

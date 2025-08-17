@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome to TASTY BITE</title>
+    <style>
+        body {
+            background: url("https://img.freepik.com/free-photo/top-view-burger-french-fries-plate_23-2148235027.jpg?semt=ais_hybrid&w=740");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(238, 97, 4, 0.7);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 16px;
+            font-family: 'Georgia', serif;
+        }
+
+        .footer a {
+            color: yellow;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .homeD {
+            display: flex;
+            justify-content: center;
+            padding-left: 600px;
+            color: black;
+            font-size: 35px;
+            font-family: 'Georgia', serif;
+            text-shadow: 2px 2px 4px white;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background-color: none;
+        }
+
+        .logo {
+            font-size: 42px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: black;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: nowrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            padding: 6px 12px;
+            font-size: larger;
+        }
+
+        .nav-links a:hover {
+            color: white;
+            background-color: black;
+            border-radius: 7px;
+        }
+
+        .authentication-buttons {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-right: 50px;
+            color: white;
+        }
+
+        .authentication-buttons button {
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            background-color: black;
+            padding: 8px 18px;
+            color: white;
+        }
+
+        .authentication-buttons button a {
+            text-decoration: none;
+            color: white;
+        }
+        #cart-items {
+            margin: 120px auto 100px auto;
+            padding: 30px;
+            max-width: 600px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            font-family: Georgia, serif;
+            color: black;
+        }
+
+        #cart-items h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        #item-list li {
+            margin-bottom: 12px;
+            font-size: 18px;
+        }
+
+        #clear-cart, #buy-now {
+            display: block;
+            margin: 15px auto 0 auto;
+            padding: 10px 20px;
+            background-color: #ee6104;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        #clear-cart:hover,
+        #buy-now:hover {
+            background-color: #cc4f03;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">&#127839;<em>TastyBite</em></div>
+            <div class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="cart.html">Cart &#128722;</a>
+            </div>
+            <div class="authentication-buttons">
+                <button><a href="./login.html">Sign in</a></button>
+            </div>
+        </div>
+    </header><br><br>
+    <div id="cart-items">
+        <h2>Your Cart</h2>
+        <ul id="item-list"></ul>
+        <button id="clear-cart">Clear Cart</button>
+        <button id="buy-now">Buy Now</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 TastyBite. All rights reserved.</p>
+            <p>Follow us on
+                <a href="#">Instagram</a> |
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a>
+            </p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const cartStr = localStorage.getItem('cart') || '';
+            const itemList = document.getElementById('item-list');
+
+            if (!cartStr) {
+                itemList.innerHTML = '<p>Your cart is empty.</p>';
+                return;
+            }
+            const items = cartStr.split(',');
+
+            items.forEach(itemStr => {
+                if (!itemStr) return;
+                const parts = itemStr.split('|');
+                const name = parts[0] || 'Unnamed item';
+                const price = parts[1] || '0';
+
+                const li = document.createElement('li');
+                li.textContent = `${name} - ₹${price}`;
+                itemList.appendChild(li);
+            });
+
+            document.getElementById('clear-cart').addEventListener('click', () => {
+                localStorage.removeItem('cart');
+                itemList.innerHTML = '<p>Your cart is empty.</p>';
+            });
+            document.getElementById('buy-now').addEventListener('click', () => {
+                if (!cartStr) {
+                    alert("Your cart is empty.");
+                } else {
+                    alert("Thank you for your purchase! Your order has been placed.");
+                    localStorage.removeItem('cart');
+                    itemList.innerHTML = '<p>Your cart is empty.</p>';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

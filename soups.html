@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome to TASTY BITE</title>
+    <style>
+        body {
+            background: url("https://img.freepik.com/premium-photo/big-burger-with-cheese-bright-orange-yellow-background-american-fast-food-cuisine-modern_79087-4158.jpghttps://img.freepik.com/free-photo/top-view-burger-french-fries-plate_23-2148235027.jpg?semt=ais_hybrid&w=740");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(238, 97, 4, 0.7);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 16px;
+            font-family: 'Georgia', serif;
+        }
+
+        .footer a {
+            color: yellow;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .homeD {
+            display: flex;
+            justify-content: center;
+            padding-left: 600px;
+            /* padding-top: 100px; */
+            color: black;
+            font-size: 35px;
+            font-family: 'Georgia', serif;
+            text-shadow: 2px 2px 4px white;
+
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background-color: none;
+        }
+
+        .logo {
+            font-size: 42px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: black;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            flex-wrap: nowrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            padding: 6px 12px;
+            font-size: larger;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: white;
+            background-color: black;
+            border-radius: 7px;
+        }
+
+        .authentication-buttons {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-right: 50px;
+            color: white;
+
+        }
+
+        .authentication-buttons button {
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            background-color: black;
+            padding: 8px 18px;
+            color: white;
+        }
+
+        .authentication-buttons button a {
+            text-decoration: none;
+            color: white;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            padding: 20px;
+        }
+        .gallery-item {
+            text-align: center;
+            background-color: rgba(252, 157, 49, 0.85);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease;
+            width: 160px;
+
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        .gallery-item img {
+            width: 160px;
+            height: 160px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .description {
+            margin-top: 8px;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            color: black;
+        }
+        .addcart{
+            padding: 10px;
+            border: 1px solid black;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">&#127839;<em>TastyBite</em></div>
+            <div class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="cart.html">Cart &#128722;</a>
+            </div>
+            <div class="authentication-buttons">
+
+                <button><a href="./login.html" style="text-decoration: none;">Sign in </a></button>
+            </div>
+        </div>
+    </header><br><br><br><br><br><br>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://www.recipetineats.com/tachyon/2017/05/Chicken-Noodle-Soup-from-scratch_3.jpg">
+        <div class="description">Chicken Soup<br><br>&#8377; 119</div><br>
+        <button class="addcart" data-name="Chicken Soup" data-price="119">Add to Cart</button>
+        <!-- <button class="addcart"><a href="" style="text-decoration: none;">Add to Cart</a></button> -->
+      </div>
+      <div class="gallery-item">
+        <img src="https://www.culinaryhill.com/wp-content/uploads/2021/01/Mexican-Chicken-Soup-Culinary-Hill-1200x800-1.jpg">
+        <div class="description">Mexican Chicken Soup<br><br>&#8377;139</div><br>
+        <button class="addcart" data-name="Mexican Chicken Soup" data-price="139">Add to Cart</button>
+        <!-- <button class="addcart"><a href="" style="text-decoration: none;">Add to Cart</a></button> -->
+      </div>
+      <div class="gallery-item">
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/11/tomato-soup-recipe.jpg">
+        <div class="description">Tomato Soup<br><br>&#8377;99</div><br>
+        <button class="addcart" data-name="Tomato Soup" data-price="99">Add to Cart</button>
+        <!-- <button class="addcart"><a href="" style="text-decoration: none;">Add to Cart</a></button> -->
+      </div>
+      <div class="gallery-item">
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/08/sweet-corn-soup-recipe.jpg">
+        <div class="description">Corn Soup<br><br>&#8377;109</div><br>
+        <button class="addcart" data-name="Corn Soup" data-price="109">Add to Cart</button>
+        <!-- <button class="addcart"><a href="" style="text-decoration: none;">Add to Cart</a></button> -->
+      </div>
+      <div class="gallery-item">
+        <img src="https://easyindiancookbook.com/wp-content/uploads/2023/07/manchow-soup-veg-6.jpg">
+        <div class="description">Veg Manchow Soup<br><br>&#8377;119</div><br>
+        <button class="addcart" data-name="Veg Manchow Soup" data-price="119">Add to Cart</button>
+
+      </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 TastyBite. All rights reserved.</p>
+            <p>Follow us on
+                <a href="#">Instagram</a> |
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a>
+            </p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
